@@ -18,7 +18,7 @@ Efni eftirfarandi handbóka sem stofnunin gefur út er notað sem leiðarvísir 
 
 Auk þess tekur gervigreindin mið af öryggis- og persónuverndarsjónarmiðum sem skilgreind eru af öryggisstjóra stofnunarinnar og persónuvernd. Skipanirnar vísa í kafla handbókanna við hverja reglu og sama tilvísun fylgir hverri athugasemd, svo hægt sé að rekja hana.
 
-Handbækurnar eru ávallt gildandi heimild: https://island.is/s/stafraen-heilsa/utgefid-efni
+Handbækurnar eru ávallt gildandi heimild: https://island.is/s/stafraen-heilsa/stefnur
 
 ## Hvernig yfirferðin fer fram
 
