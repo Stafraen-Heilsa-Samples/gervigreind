@@ -62,7 +62,7 @@ Framendaskipunin bætir við einkunn fyrir endursmíðanleika (Rebuild) og eldri
 
 ### Undanþága prófunarkóða
 
-Verkefni undir `Tests/` eru undanþegin gæðahliðum sem gilda um framleiðslukóða (warnings-as-errors, greiningarpakkar, reglusett, stílreglur, skjölunarkröfur). Slakari stillingar í prófunarverkefnum eru ekki athugasemd. Einu gæðakröfurnar sem gilda um prófunarkóða eru þekjumörkin (≥80% á nýjum og breyttum kóða, ≥65% í heild og má ekki lækka milli útgáfa) og að hverri villu- eða afturfararlagfæringu fylgi nýtt próf.
+Verkefni undir `Tests/` eru undanþegin gæðahliðum sem gilda um kóða sem keyrir í raunumhverfi (warnings-as-errors, greiningarpakkar, reglusett, stílreglur, skjölunarkröfur). Slakari stillingar í prófunarverkefnum eru ekki athugasemd. Einu gæðakröfurnar sem gilda um prófunarkóða eru þekjumörkin (≥80% á nýjum og breyttum kóða, ≥65% í heild og má ekki lækka milli útgáfa) og að hverri villu- eða afturfararlagfæringu fylgi nýtt próf.
 
 ## Skipanir
 
