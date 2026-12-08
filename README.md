@@ -22,7 +22,7 @@ Handbækurnar eru ávallt gildandi heimild: https://island.is/s/stafraen-heilsa/
 
 ## Hvernig yfirferðin fer fram
 
-1. **Sjálfvirk yfirferð á pull request.** Verkflæðið `00-pr-review.yml` í hverri kóðageymslu vísar á þá skipun sem á við um tæknistaflann. Þar sem nýja afhendingarferlið hefur verið virkjað (í innleiðingu) hefst yfirferðin þegar allar aðrar athuganir á PR eru búnar og grænar.
+1. **Sjálfvirk yfirferð á pull request.** Verkflæðið `00-pr-review.yml` í hverri kóðageymslu vísar á þá skipun sem á við um tæknistaflann. Yfirferðin keyrir á PR frá `feature/`, `bug/` og `hotfix/` greinum (Handbók um afhendingu hugbúnaðar, kafli 8.1). Þar sem nýja afhendingarferlið hefur verið virkjað (í innleiðingu) hefst yfirferðin þegar allar aðrar athuganir á PR eru búnar og grænar.
 2. **Umfang.** Farið er yfir nýjan og breyttan kóða í PR, og eldri skrár aðeins ef breytingin snertir þær beint. Gervigreindin les einnig fyrri umræðu á PR.
 3. **Yfirferðarskjal verður alltaf til.** Skipanirnar krefjast þess að yfirferðarskjal og mæliskjal séu útbúin þó engar athugasemdir finnist; skjalið er formleg skráning á yfirferðinni. (Undantekning: eldri Next.js skipunin svarar aðeins „Everything looks good!“ ef ekkert finnst.)
 4. **Athugasemdir með alvarleikastigi**, flokkun (`Org-Policy`, `Best-Practice`, `Security-Standard`), staðsetningu í kóða, tillögu að lagfæringu og tímamati.
@@ -59,6 +59,7 @@ Framendaskipunin bætir við einkunn fyrir endursmíðanleika (Rebuild) og eldri
 - **Að hafna lagfæringu:** eigandi PR afturkallar commitið (`git revert <sha>`), hakar í `DEVIN-AUTOFIX-OPT-OUT` boxið og svarar athugasemdinni með ástæðu. Þá ýtir gervigreindin engu frekar á greinina, en eigandinn tekur ábyrgð á sambærilegri lagfæringu og athugasemdirnar standa áfram opnar.
 - Afturköllun **án** haks telst ekki höfnun: lagfæringin er sett inn aftur við næstu yfirferð og skráð sem High athugasemd.
 - Ef ekki tekst að ýta á greinina er breytingin birt sem diff í athugasemd á PR og eigandinn setur hana inn sjálfur.
+- Á `hotfix/` greinum eru engar sjálfvirkar lagfæringar gerðar. Þar fylgir hverri athugasemd aðeins tillaga að lagfæringu (Handbók um afhendingu hugbúnaðar, kafli 8.4).
 
 ### Undanþága prófunarkóða
 
